@@ -1,0 +1,21 @@
+* {
+  box-sizing: border-box;
+}
+
+.select {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    padding: 8px 10px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    background-color: #ffffff;
+    font-size: 0.95rem;
+    color: #333333;
+    cursor: pointer;
+}
+
+
+select:hover {
+    border: 1px solid rgba(0, 0, 0, 0.856);
+}

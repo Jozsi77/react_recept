@@ -1,0 +1,26 @@
+* {
+  box-sizing: border-box;
+}
+
+.favoriteBtn {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color: #fff0f3;
+    border: 1px solid #ffccd5;
+    border-radius: 6px;
+    padding: 6px 10px;
+    cursor: pointer;
+    transition: background-color 0.2s, border-color 0.2s;
+}
+
+.favoriteBtn:hover {
+    background-color: #e40931;
+    border-color: #ff4d6d;
+}
+
+.favoriteBtn img {
+    width: 100%;
+    height: 1rem;
+}

@@ -1,0 +1,22 @@
+* {
+  box-sizing: border-box;
+}
+
+.detailsBtn {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: center;
+    background-color: #eef5f0;
+    border: 1px solid #c3e0cb;
+    border-radius: 6px;
+    padding: 6px 12px;
+    font-size: 0.9rem;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.detailsBtn:hover {
+    background-color: #2b9348;
+    color: #ffffff;
+}
